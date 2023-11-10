@@ -6,14 +6,14 @@ Once done, you can add the existing YAML file in the [AzureDevOpsTemplates folde
 
 If you are going to use the contents of the repository for testing then you will need to [create a variable group](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/variable-groups?view=azure-devops&tabs=yaml&WT.mc_id=DP-MVP-5004032). At the very least you will need the below variables configured:
 
-- BuildConfiguration - Configuration for build (Dev, Test, Release, etc)
+- BuildConfiguration - Configuration for build (Dev, Test, Release, etc). Release tends to be a common one.
 - SQLPoolartifactname - A name for the created artifact
 - AzureSubscription - A reference to an Azure subscription is required for the task to work, can be any one as will not be used
-- aadSqlUsername - Azure AD/MS Entra account used
-- aadSqlpw - Azure AD/MS Entra account used
-- DestSQLConnString - The connection string for the Fabric Data Warehouse (found in settings)
+- aadSqlUsername - Azure AD/Microsoft Entra account used
+- aadSqlpw - Azure AD/Microsoft Entra account used
+- DestSQLConnString - The connection string for the Fabric Data Warehouse (found in the settings of your Microsoft Fabric Data Warehouse)
 - DestinationDW - The name of the Data Warehouse
-- Targetfile - Name of the dacpac file created (default is dame name as .sqlproj file, in this case FabricDWproject.dacpac)
+- Targetfile - Name of the dacpac file created (default is same name as .sqlproj file, in this case FabricDWproject.dacpac)
 
 
 
