@@ -1,4 +1,4 @@
-# Fabric Data Engineering Associate certification
+# Fabric Data Engineer Associate certification
 Currently, the only Microsoft Fabric exam that you need knowledge about database projects for is the '[Microsoft Certified: Microsoft Fabric Data Engineering Associate](https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineering-associate/?WT.mc_id=DP-MVP-5004032)' certification. 
 
 You must pass the [DP-700 exam](https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-700/?WT.mc_id=DP-MVP-5004032) in order to gain this certification. Which is currently in beta.
